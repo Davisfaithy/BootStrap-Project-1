@@ -1,0 +1,27 @@
+/* Layout styles to match provided mockup */
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Arial,Helvetica,sans-serif}
+
+/* Header / Footer */
+.header,.footer{background:#0d6efd;color:#fff;text-align:center}
+.header{padding:18px 0}
+.header h1{margin:0;font-size:48px;font-weight:700}
+.footer{padding:14px 0}
+.footer h3{margin:0;font-size:28px;font-weight:700}
+
+/* Main area with white outer border and inner turquoise panels */
+.main-wrapper{background:#fff;padding:8px}
+.main{display:flex;gap:18px;height:70vh;min-height:420px}
+
+.col{background:#12d1e8;color:#fff;display:flex;align-items:center;justify-content:center}
+.col-left{width:18%}
+.col-middle{width:18%}
+.col-right{flex:1}
+
+.col h6{margin:0;font-size:24px;font-weight:700}
+
+/* Keep everything responsive on small screens */
+@media (max-width:800px){
+  .main{flex-direction:column;height:auto}
+  .col-left,.col-middle{width:auto}
+}
